@@ -52,6 +52,7 @@ public class DoLoopPB {
             if (!choice.equalsIgnoreCase("Y")) {
                 loop = false;
             }
-        } while (loop);
+        } while (!loop);
+        myScanner.close();
     }
 }

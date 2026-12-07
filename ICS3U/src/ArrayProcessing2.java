@@ -86,6 +86,7 @@ public class ArrayProcessing2 {
             studentNames[index] = namesList2[i];
             index++;
         }
+        System.out.println(Arrays.toString(studentNames));
         System.out.println();
 
         // Question 2
