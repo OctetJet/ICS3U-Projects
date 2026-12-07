@@ -51,35 +51,36 @@ public class ReturnTypeMethods {
         System.out.println("The slope of any line with coordinates: (" + x1 + ", " + y1 + "), (" + x2 + ", " + y2 + ") is = " + slopeAny);
 
         distance = distance(x1, x2, y1, y2);
-        System.out.println("The distance between point (" + x1 + ", " + y1 +") and point (" + x2 + ", " + y2 + ") is = " + distance);
+        System.out.println("The distance between point (" + x1 + ", " + y1 + ") and point (" + x2 + ", " + y2 + ") is = " + distance);
 
         midx = midx(x1, x2);
         midy = midy(y1, y2);
-        System.out.println("The midpoint between point (" + x1 + ", " + y1 +") and point (" + x2 + ", " + y2 + ") is = (" + midx + ", " + midy + ")");
+        System.out.println("The midpoint between point (" + x1 + ", " + y1 + ") and point (" + x2 + ", " + y2 + ") is = (" + midx + ", " + midy + ")");
     }
+
     // Question 1
-    public static double convertCmToIn (double Cm) {
+    public static double convertCmToIn(double Cm) {
         double Inches;
         Inches = Cm / 2.54;
         return Inches;
     }
 
     // Question 2
-    public static double convertPoundsToKg (double p) {
+    public static double convertPoundsToKg(double p) {
         double KG;
         KG = p / 2.2;
         return KG;
     }
 
     // Question 3
-    public static double convertKmToM (double KM) {
+    public static double convertKmToM(double KM) {
         double M;
         M = KM / 0.62;
         return M;
     }
 
     // Question 4
-    public static double slope (double x1, double y1, double x2, double y2) {
+    public static double slope(double x1, double y1, double x2, double y2) {
         return LearnMethods.slope(x1, y1, x2, y2);
     }
 
