@@ -119,7 +119,7 @@ public class ReturnTypeMethods2 {
         for (int i = 0; i < test; i++) {
             System.out.println("Please enter side a of the triangle: ");
             double a = myScanner.nextDouble();
-            System.out.println("Please enter side be of the triangle");
+            System.out.println("Please enter side b of the triangle");
             double b = myScanner.nextDouble();
             System.out.println("Please enter side c of the triangle");
             double c = myScanner.nextDouble();
@@ -156,9 +156,15 @@ public class ReturnTypeMethods2 {
             System.out.println("Please enter the coordinate of y3: ");
             double ty3 = myScanner.nextDouble();
 
-            if (ty1 == ty2 || ty1 == ty3 || ty3 == ty2) {
+            double a = distanceSquared(tx1, tx2, ty1 ,ty2);
+            double b = distanceSquared(tx2, tx3, ty2, ty3);
+            double c = distanceSquared(tx1, tx3, ty1, ty3);
+
+
+            if (a + b == c || b + c == a || a + c == b) {
                 System.out.println("The triangle is a right angle triangle");
-            } else {
+            }
+            else {
                 System.out.println("The triangle is not a right angle triangle");
             }
             System.out.println();
@@ -171,5 +177,11 @@ public class ReturnTypeMethods2 {
         s2 = s * (s - a) * (s - b) * (s - c);
         A = Math.sqrt(s2);
         return A;
+    }
+
+    public static double distanceSquared(double x1, double x2, double y1, double y2) {
+        double d;
+        d = ((x2 - x1) * (x2 - x1)) + ((y2 - y1) * (y2 - y1));
+        return d;
     }
 }
